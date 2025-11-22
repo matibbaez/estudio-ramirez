@@ -1,0 +1,255 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro'; 
+import Stats from '../components/Stats.astro'; 
+---
+
+<Layout title="Estudio Jurídico Ramírez | Jubilaciones y Familia">
+    
+    <Navbar />
+
+    <header class="relative pt-40 pb-24 bg-stone-50">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            
+            <div class="space-y-8 animate-fade-in-up relative z-10">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-white border border-stone-200 rounded-full shadow-sm">
+                    <div class="flex text-yellow-500 text-sm">★★★★★</div>
+                    <span class="text-xs font-bold text-stone-600 uppercase tracking-widest">Más de 20 años de experiencia</span>
+                </div>
+
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif text-navy-900 leading-[1.1]">
+                    Acompañamos cada etapa de <span class="italic text-teal-600">su vida.</span>
+                </h1>
+                
+                <p class="text-stone-600 text-xl font-light leading-relaxed">
+                    Especialistas en Jubilaciones, Pensiones y Derecho de Familia. 
+                    Brindamos un asesoramiento cercano, claro y honesto para proteger su futuro y el de sus seres queridos.
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#previsional" class="bg-navy-900 text-white px-8 py-4 rounded-md font-bold uppercase tracking-widest hover:bg-navy-800 transition-all shadow-xl text-sm">
+                        Trámites Jubilatorios
+                    </a>
+                    <a href="#civil" class="bg-white text-navy-900 border border-stone-300 px-8 py-4 rounded-md font-bold uppercase tracking-widest hover:border-navy-900 transition-all text-sm">
+                        Sucesiones y Familia
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative h-[500px] rounded-t-[10rem] rounded-b-2xl overflow-hidden shadow-2xl border-8 border-white">
+                 <img 
+                    src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=1000&auto=format&fit=crop" 
+                    alt="Atención Cálida Estudio Ramírez" 
+                    class="w-full h-full object-cover grayscale-[0.2]"
+                />
+                </div>
+        </div>
+    </header>
+
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            
+            <div id="previsional" class="mb-20">
+                <div class="flex items-center gap-4 mb-10">
+                    <div class="w-16 h-1 bg-teal-600"></div>
+                    <h2 class="text-3xl md:text-4xl font-serif text-navy-900">Derecho Previsional</h2>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 bg-stone-50 rounded-xl hover:bg-teal-50 transition-colors group">
+                        <h3 class="text-xl font-serif text-navy-900 font-bold mb-3 group-hover:text-teal-700">Jubilaciones y Pensiones</h3>
+                        <p class="text-stone-600 leading-relaxed">Planificación del retiro. Analizamos sus aportes para lograr el mejor haber posible.</p>
+                    </div>
+                    <div class="p-8 bg-stone-50 rounded-xl hover:bg-teal-50 transition-colors group">
+                        <h3 class="text-xl font-serif text-navy-900 font-bold mb-3 group-hover:text-teal-700">Retiros por Invalidez</h3>
+                        <p class="text-stone-600 leading-relaxed">Gestión integral de retiros transitorios por incapacidad laboral.</p>
+                    </div>
+                    <div class="p-8 bg-stone-50 rounded-xl hover:bg-teal-50 transition-colors group">
+                        <h3 class="text-xl font-serif text-navy-900 font-bold mb-3 group-hover:text-teal-700">Reajustes de Haberes</h3>
+                        <p class="text-stone-600 leading-relaxed">Reclamos por mala liquidación. Defendemos el valor real de su jubilación.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="civil">
+                <div class="flex items-center gap-4 mb-10">
+                    <div class="w-16 h-1 bg-gold-500"></div> <h2 class="text-3xl md:text-4xl font-serif text-navy-900">Familia y Amparos</h2>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 bg-stone-50 rounded-xl hover:bg-orange-50 transition-colors group">
+                        <h3 class="text-xl font-serif text-navy-900 font-bold mb-3 group-hover:text-gold-600">Sucesiones</h3>
+                        <p class="text-stone-600 leading-relaxed">Trámites sucesorios ágiles. Transmisión de bienes y regularización de propiedades.</p>
+                    </div>
+                    <div class="p-8 bg-stone-50 rounded-xl hover:bg-orange-50 transition-colors group">
+                        <h3 class="text-xl font-serif text-navy-900 font-bold mb-3 group-hover:text-gold-600">Divorcios</h3>
+                        <p class="text-stone-600 leading-relaxed">Disolución del vínculo matrimonial y división de bienes con reserva y contención.</p>
+                    </div>
+                    <div class="p-8 bg-stone-50 rounded-xl hover:bg-orange-50 transition-colors group">
+                        <h3 class="text-xl font-serif text-navy-900 font-bold mb-3 group-hover:text-gold-600">Amparos de Salud</h3>
+                        <p class="text-stone-600 leading-relaxed">Acciones rápidas ante negativas de Obras Sociales o Prepagas.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="opiniones" class="py-20 bg-navy-900 text-white text-center">
+        <div class="container mx-auto px-6">
+            
+            <div class="text-center mb-16 opacity-0 translate-y-4 transition-all duration-700 ease-out" id="reviews-stats"> 
+                <h2 class="text-6xl md:text-7xl font-serif font-bold mb-4 leading-none text-white">
+                    <span class="counter" data-target="24">0</span><span class="text-gold-500">+</span>
+                </h2>
+                <p class="text-xl text-stone-300 font-serif mb-8">
+                    Reseñas | <span class="text-gold-500">5 Estrellas de Calificación</span>
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm border border-white/10">
+                    <div class="flex text-yellow-400 text-sm mb-4">★★★★★</div>
+                    <p class="text-stone-200 italic mb-4">"Excelentes profesionales. Me jubilaron a tiempo y siempre me explicaron todo con mucha paciencia. Muy recomendables."</p>
+                    <span class="text-xs font-bold text-white uppercase">— Cliente Jubilado</span>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm border border-white/10">
+                    <div class="flex text-yellow-400 text-sm mb-4">★★★★★</div>
+                    <p class="text-stone-200 italic mb-4">"Tuve que hacer una sucesión complicada y ellas lo resolvieron bárbaro. Muy humanas y claras."</p>
+                    <span class="text-xs font-bold text-white uppercase">— Cliente de Sucesión</span>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm border border-white/10 hidden lg:block">
+                    <div class="flex text-yellow-400 text-sm mb-4">★★★★★</div>
+                    <p class="text-stone-200 italic mb-4">"Gracias a las doctoras logré que la obra social cubriera el tratamiento. Eternamente agradecida."</p>
+                    <span class="text-xs font-bold text-white uppercase">— Amparo de Salud</span>
+                </div>
+            </div>
+            
+            <div class="mt-12">
+                <a href="https://wa.me/54911XXXXXXXX" class="inline-block bg-gold-500 text-navy-900 px-8 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-white transition-colors shadow-xl">
+                    Solicitar Entrevista
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Lógica de Animación de Números (Solo se activa al scrollear)
+        document.addEventListener('DOMContentLoaded', () => {
+            const section = document.getElementById('reviews-stats');
+            const counters = document.querySelectorAll('.counter');
+            
+            let started = false; 
+
+            const startAnimation = () => {
+                if (started) return;
+                started = true;
+
+                // 1. Entrada Fade In Up
+                if (section) {
+                    section.classList.remove('opacity-0', 'translate-y-4');
+                    section.classList.add('opacity-100', 'translate-y-0');
+                }
+
+                // 2. Conteo Numérico (Solo animamos el 24)
+                counters.forEach(c => {
+                    const counter = c as HTMLElement;
+                    const targetAttr = counter.getAttribute('data-target');
+                    if (!targetAttr) return;
+
+                    const target = +targetAttr;
+                    const duration = 2000; 
+                    const increment = target / (duration / 16); // Velocidad
+                    
+                    let current = 0;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        
+                        if (current < target) {
+                            // Como es un número entero (24), usamos Math.ceil
+                            counter.innerText = Math.ceil(current).toString();
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.innerText = target.toString(); // Asegurar que muestre 24
+                        }
+                    };
+
+                    updateCounter();
+                });
+            };
+
+            // Observer: Detecta cuando la sección entra en pantalla
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        startAnimation();
+                    }
+                });
+            }, { threshold: 0.5 }); // Se activa cuando el 50% de la sección es visible
+
+            if (section) observer.observe(section);
+        });
+    </script>
+
+    <footer class="bg-navy-900 text-stone-300 border-t-4 border-gold-500 font-sans text-sm relative">
+        
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                
+                <div class="space-y-6">
+                    <h3 class="font-serif text-2xl text-white font-bold tracking-wide">ESTUDIO RAMÍREZ</h3>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gold-500 block mt-1">Dras. Ramírez & Asoc.</span>
+                    <p class="text-stone-400 leading-relaxed opacity-90 text-sm font-light">
+                        Más de 20 años acompañando a familias y adultos mayores. Brindamos tranquilidad jurídica con un trato humano y personalizado.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-white font-bold text-lg mb-6">Jubilaciones</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#previsional" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Planificación</a></li>
+                        <li><a href="#previsional" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Reajustes de Haberes</a></li>
+                        <li><a href="#previsional" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Retiros por Invalidez</a></li>
+                        <li><a href="#previsional" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Amparos de Salud</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-white font-bold text-lg mb-6">Derecho Civil</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#civil" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Sucesiones</a></li>
+                        <li><a href="#civil" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Divorcios</a></li>
+                        <li><a href="#civil" class="hover:text-gold-500 transition-colors flex items-center gap-2"><span class="text-gold-500">›</span> Alimentos y Visitas</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-white font-bold text-lg mb-6">Contacto Directo</h4>
+                    <ul class="space-y-4">
+                        <li>
+                            <strong class="block text-white font-sans">Oficina Central</strong>
+                            <span class="block">Calle Falsa 123, Piso 1</span>
+                            <span class="block">Zona Tribunales, Buenos Aires</span>
+                        </li>
+                        <li class="pt-2">
+                            <strong class="text-gold-500 text-lg tracking-wide block">11 XXXX-XXXX</strong>
+                            <span class="text-xs">Llamadas y WhatsApp</span>
+                        </li>
+                        <li>
+                            <a href="mailto:consultas@estudioramirez.com" class="hover:text-gold-500 transition-colors">consultas@estudioramirez.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-700/50 pt-8 mt-12 flex flex-col md:flex-row justify-between text-xs text-stone-500">
+                <p>&copy; 2025 Estudio Jurídico Ramírez. Todos los derechos reservados.</p>
+                <div class="flex gap-4 mt-2 md:mt-0">
+                    <a href="#" class="hover:text-gold-500 transition-colors">Aviso Legal</a>
+                    <a href="#" class="hover:text-gold-500 transition-colors">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</Layout>

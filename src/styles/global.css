@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tipografía elegante y legible */
+  --font-serif: "Lora", serif;
+  --font-sans: "Lato", sans-serif;
+
+  /* PALETA RAMÍREZ (Verde Petróleo & Beige) */
+  --color-navy-800: #115e59; /* Teal 800 - Verde oscuro elegante */
+  --color-navy-900: #134e4a; /* Teal 900 - Muy sobrio */
+  
+  --color-gold-500: #d4b483; /* Beige/Dorado suave */
+  --color-gold-600: #c19e67;
+}
